@@ -1,0 +1,16 @@
+name: slack-workspace
+version: 0.1.0
+description: "Profile-scoped Slack workspace tools for reading messages, posting messages, and retrieving permalinks."
+author: Gerben Burgers
+
+provides_tools:
+  - slack_workspace_history
+  - slack_workspace_post_message
+  - slack_workspace_get_permalink
+
+config_schema:
+  allowed_channels:
+    type: list
+    default: []
+    description: "Slack channel IDs this plugin is authorized to access. An empty list denies all access."
+    required: true
